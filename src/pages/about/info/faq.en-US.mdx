@@ -1,115 +1,59 @@
 ---
 title: FAQ
-description: Below, we answer some of the most frequently asked questions we get. If you have a question that's not answered here, please ask them on our Discord! Our team and ecosystem is always online and ready to discuss new ideas and questions.
+description: "Answers to common questions about ZetaChain, ZetaLabs, the ZETA token and its move to Solana."
 ---
-
-import { globalLinks } from "~/constants";
 
 ## General
 
 ### What is ZetaChain?
 
-An EVM-compatible L1 blockchain that connects everything. ZetaChain makes it
-easy to build interoperable dApps that span any chain including Bitcoin —
-leveraging liquidity on multiple networks and reading and updating states on all
-connected networks.
+ZetaChain builds [ZetaLabs](https://www.zetachain.com/zetalabs), financial
+intelligence and private AI for crypto, stocks and prediction markets, with
+leading models and live data. ZETA is the native token behind it.
 
-Read more about ZetaChain [here](/about).
+Read more on the [About ZetaChain](https://www.zetachain.com/company) page.
 
 ### What is ZETA?
 
-ZETA is ZetaChain's native coin. It is used as gas for the network, just as ETH
-is used on Ethereum, and for maintaining and incentivizing decentralization
-through staking, bonding, slashing, and governance.
+ZETA is the token behind ZetaLabs. On Dec 9, 2026 it moved to Solana as a native
+token, 1:1 under the same ticker. Read more about the
+[ZETA token](/about/token-utility/token) and
+[ZETA on Solana](https://www.zetachain.com/zeta).
 
-Read more about the ZETA token [here](/about/token-utility/token).
+### What happened to the ZetaChain Layer 1?
 
-### How do fees work on ZetaChain?
+The ZetaChain Layer 1 was a Proof of Stake blockchain built with the Cosmos SDK.
+It halted at block height 20,755,000 on Dec 9, 2026, when a snapshot recorded
+every balance, and it will not be restarted. ZetaScan remains available, and an
+archive node with read-only RPC is provided through Oct 31, 2027. These docs
+describe the network as it ran.
 
-A user pays for all fees within a single transaction when performing actions
-that span connected chains through ZetaChain. All fees (ZetaChain network fees,
-destination gas fees) are bundled in a single transaction.
+## Moving ZETA to Solana
 
-### Is ZetaChain a "sidechain"?
+### How do I move my ZETA to Solana?
 
-No, ZetaChain is an L1 smart-contract-enabled blockchain that has chain-agnostic
-interoperability built in. It is not a sidechain, rollup, or bridge.
+Claim ZETA on Solana at the
+[ZetaHub migration portal](https://hub.zetachain.com/migrate). Your claim is the
+balance your address held at the snapshot. There is no fee, no SOL is needed,
+and the minimum is 10 ZETA. The portal asks for a signature, never a
+transaction, and never a seed phrase.
 
-### How does ZetaChain compare to other solutions?
+### I staked ZETA. Do I need to unstake?
 
-ZetaChain is, at the time of writing, unique in its support for chain-agnostic
-interoperable dApps. No other blockchain enables fully interoperable smart
-contracts. This feature allows an unbounded platform to build applications that
-function as if everything lived on a single chain. Although some systems like
-Cosmos offer interoperability within the IBC ecosystem, ZetaChain brings
-seamless interoperability to all chains, including non-smart-contract chains
-like Bitcoin and Dogecoin. As a blockchain and smart contract platform,
-ZetaChain provides a fully public, transparent, decentralized interoperability
-solution that supports both messaging and smart contracts. Developers on
-ZetaChain only need to implement their dApp logic,
-while ZetaChain handles the transaction of data and value across chains in a
-trust-minimized way. Rather than outsourcing security to third-party oracle and
-relay like LayerZero to transfer data/value across chains -- which requires full
-trust from the users in the applications and relayer + oracle -- ZetaChain
-provides a simpler and more robust trust model to transact across chains where a
-developer and user alike need only trust the network for the delivery of their
-data and value.
+No. Delegated and unbonding ZETA was credited automatically at the snapshot.
+Staking rewards stopped at the snapshot height.
 
-### Is ZetaChain a bridge? How is it different from a bridge?
+### I hold ZETA on an exchange. What do I do?
 
-ZetaChain is not a bridge. At its core, ZetaChain is a blockchain and
-interoperability smart contract and messaging platform. One can build
-need-specific bridges through ZetaChain, although ZetaChain has value transfer
-between connected chains built-in. Transferring value through ZetaChain also
-does not require
-wrapping of assets. Wrapped assets and centralized vaults are often the points
-of failure or exploits that result in losses of hundreds of millions of dollars
-that are not uncommon (Wormhole hack, Poly Network hack). With ZetaChain, all
-funds at rest are not at risk, because there is no interdependency via
-wrapping/locking.
+Nothing. Exchange balances convert without holder action. Each exchange sets its
+own window and announces it to its users.
 
-### What's the difference between ZetaChain messaging and smart contracts?
+### What about ZETA on Ethereum and bridged assets?
 
-Messaging allows a developer to send data and value between smart contracts,
-whether they are on ZetaChain or on connected chains. One can deploy smart
-contracts on connected chains and just pass messages between them through
-ZetaChain in a similar manner to other interoperability messaging protocols like
-LayerZero, but ZetaChain's interoperable smart contracts let developers maintain
-their logic within a single place, reducing overhead and enabling smart contract
-logic to control even non-smart-contract chains like Bitcoin and Dogecoin.
-
-## Security
-
-### How does ZetaChain handle a case where a source TX is reverted (e. g. on a PoW chain due to an attack)?
-
-Upon detection of the very deep re-organization, ZetaChain will halt and the
-recovery would be a social process between various stakeholders including
-ZetaChain validators and team, dApps developers, and end users. The dApps
-developers should build in the capability to resolve inconsistent states due to
-the very deep re-organization.
-
-### Is there an interface where we can run a PoS validator?
-
-Check out the validator docs [here](/nodes/start-here/requirements).
-
-## Testnet and Mainnet
-
-### When will mainnet be released?
-
-We will be releasing a full schedule for the launch of our testnet and ZetaChain
-mainnet soon. Stay tuned on our Twitter, Discord, and Telegram for updates. The
-current testnet is live, and you can develop dApps with that.
-
-### How do I get ZETA?
-
-You can request testnet ZETA in the faucet channel on our Discord server or use
-the faucet on the command line, learn more in the [faucet
-docs](/reference/faucet). This testnet ZETA does not and will
-never have any monetary value. It is solely for testing purposes, so that people
-can experience the use and power of ZetaChain.
+ZETA on Ethereum (ERC-20) is not changed. ZRC-20 tokens still held on ZetaChain
+at the snapshot can be claimed back on their original chain through ZetaHub.
+ZETA that was in pools and contracts at the snapshot can't be claimed by a key.
 
 ### Does testnet ZETA have any value?
 
-No, testnet ZETA does not have any value, and will never have any monetary
-value. Performing transactions or acquiring ZETA on testnet networks is purely
-for testing purposes.
+No. Testnet ZETA has no monetary value and never will.
