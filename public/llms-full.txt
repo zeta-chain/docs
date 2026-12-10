@@ -44,7 +44,7 @@ Key links:
 - ZETA moved to Solana on Dec 9, 2026 as a native token, 1:1 under the same ticker.
 - A snapshot recorded every balance at block height 20,755,000: liquid, delegated, unbonding and unclaimed rewards. The ZetaChain Layer 1 halted at that height and will not be restarted.
 - Holders claim ZETA on Solana at the ZetaHub migration portal (https://hub.zetachain.com/migrate). There is no fee, no SOL is needed, and the minimum is 10 ZETA. The portal asks for a signature, never a transaction, and never a seed phrase.
-- Staked ZETA was credited automatically at the snapshot. No one needs to unstake. Staking rewards stopped at the snapshot height.
+- Staked ZETA was credited automatically at the snapshot. No one needed to unstake. Staking rewards stopped at the snapshot height.
 - Exchange balances convert without holder action. Each exchange sets its own window.
 - ZETA on Ethereum (ERC-20) is not changed.
 - ZRC-20 tokens held on ZetaChain at the snapshot can be claimed back on their original chain through ZetaHub. ZETA that was in pools and contracts at the snapshot can't be claimed by a key.
