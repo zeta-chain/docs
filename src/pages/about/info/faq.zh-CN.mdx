@@ -1,64 +1,42 @@
 ---
 title: 常见问题
-description: 以下整理了大家最常问的问题，如未找到你的疑惑，欢迎加入 Discord 提问！团队与生态伙伴始终在线，乐于探讨新想法与问题。
+description: "关于 ZetaChain、ZetaLabs、ZETA 代币及其迁移至 Solana 的常见问题解答。"
 ---
-
-import { globalLinks } from "~/constants";
 
 ## 通用问题
 
 ### 什么是 ZetaChain？
 
-ZetaChain 是一条兼容 EVM 的一层公链，可连接所有链。它让开发者轻松构建跨越任意链（包含比特币）的互操作 dApp，可以读取并更新所有已连接网络的状态，并汇集多网络的流动性。
+ZetaChain 构建 [ZetaLabs](https://www.zetachain.com/zetalabs)，面向加密货币、股票和预测市场的金融智能与私密 AI，集成领先模型和实时数据。ZETA 是其原生代币。
 
-在 [此处](/about) 了解更多 ZetaChain 详情。
+在 [关于 ZetaChain](https://www.zetachain.com/company) 页面了解更多。
 
 ### 什么是 ZETA？
 
-ZETA 是 ZetaChain 的原生代币。就像 Ethereum 使用 ETH 支付 Gas 一样，ZETA 既是网络 Gas，也用于通过质押、绑定、惩罚与治理来维护并激励网络去中心化。
+ZETA 是 ZetaLabs 背后的代币。2026 年 12 月 9 日，ZETA 已迁移至 Solana，成为 Solana 原生代币，按 1:1 兑换，代码不变。进一步了解 [ZETA 代币](/about/token-utility/token) 和 [Solana 上的 ZETA](https://www.zetachain.com/zeta)。
 
-在 [这里](/about/token-utility/token) 进一步了解 ZETA 代币。
+### ZetaChain Layer 1 现在怎么样了？
 
-### ZetaChain 的费用如何收取？
+ZetaChain Layer 1 曾是一条基于 Cosmos SDK 构建的权益证明（Proof of Stake）区块链。它已于 2026 年 12 月 9 日在区块高度 20,755,000 停止运行，快照记录了所有余额，且不会重启。ZetaScan 将继续可用，并提供只读 RPC 的归档节点至 2027 年 10 月 31 日。本文档描述的是该网络运行时的情况。
 
-当用户通过 ZetaChain 在已连接链之间执行操作时，只需在单笔交易中支付全部费用。所有费用（ZetaChain 网络手续费、目标链 Gas 等）都会在这笔交易里一次性结算。
+## 将 ZETA 迁移至 Solana
 
-### ZetaChain 是“侧链”吗？
+### 如何将 ZETA 迁移至 Solana？
 
-不是。ZetaChain 是具备链无关互操作能力的一层智能合约区块链。它既不是侧链，也不是 Rollup，更不是传统意义的桥。
+请在 [ZetaHub 迁移门户](https://hub.zetachain.com/migrate) 领取 Solana 上的 ZETA。可领取数量为你的地址在快照时持有的余额。无手续费，无需 SOL，最低 10 ZETA。门户只会请求签名，绝不会请求交易，也绝不会索要助记词。
 
-### ZetaChain 与其他方案相比如何？
+### 我质押了 ZETA，需要解除质押吗？
 
-截至目前，ZetaChain 在支持链无关互操作 dApp 方面独树一帜。没有其他区块链能提供完全互操作的智能合约。这项能力让开发者得以像在单链上构建一样打造覆盖多条连接链的应用。尽管 Cosmos 等系统在 IBC 生态中提供互操作性，ZetaChain 则将无缝互操作拓展到所有链，包含比特币、狗狗币等非智能合约链。作为区块链与智能合约平台，ZetaChain 提供公开、透明、去中心化的互操作方案，同时支持消息传递与智能合约。开发者只需实现 dApp 业务逻辑，ZetaChain 会以最小信任假设处理跨越连接链的数据与价值转移。不像 LayerZero 等方案需依赖第三方预言机/中继承担安全性——用户必须完全信任应用与中继 + 预言机——ZetaChain 以更简洁而稳健的信任模型在连接链之间完成交易，开发者与用户只需信任网络即可完成数据与价值的传递。
+不需要。委托中和解绑中的 ZETA 已在快照时自动计入。质押奖励在快照高度停止发放。
 
-### ZetaChain 是桥吗？与桥有什么区别？
+### 我的 ZETA 在交易所，需要做什么？
 
-ZetaChain 不是桥。本质上，它是一条区块链与互操作智能合约/消息平台。开发者可以基于 ZetaChain 构建满足特定需求的桥，此外 ZetaChain 也内建连接链之间的价值转移功能。通过 ZetaChain 转移价值无需包装资产；而包装资产与中心化托管往往是导致数亿美元亏损的事故关键（如 Wormhole、Poly Network 事件）。在 ZetaChain 中，静态资金不会因包装/锁定而暴露风险。
+无需任何操作。交易所余额会自动转换，各交易所自行安排时间并向用户公告。
 
-### ZetaChain 的消息传递与智能合约有何不同？
+### 以太坊上的 ZETA 和跨链资产怎么办？
 
-消息传递允许开发者在智能合约之间发送数据与价值，无论合约部署在 ZetaChain 还是已连接的链上。开发者可以像使用其他互操作消息协议（如 LayerZero）那样，在各链部署合约并通过 ZetaChain 传递消息；而 ZetaChain 的互操作智能合约则让开发者可以在单一位置编写应用逻辑，减少开销，并能控制比特币、狗狗币等非智能合约链。
-
-## 安全
-
-### 如果源链交易被回滚（例如 PoW 链遭攻击）时，ZetaChain 如何应对？
-
-当检测到深度链重组时，ZetaChain 会暂停运行，后续恢复将由包括 ZetaChain 验证人、核心团队、dApp 开发者与终端用户在内的多方共同协商。dApp 开发者应在应用中预留机制，以便在极端重组导致状态不一致时进行处理。
-
-### 是否有界面可以运行 PoS 验证人？
-
-请查阅 [验证人文档](/nodes/start-here/requirements)。
-
-## 测试网与主网
-
-### 主网何时上线？
-
-我们将很快公布测试网与 ZetaChain 主网的完整上线计划。请关注 Twitter、Discord 与 Telegram 获取更新。目前测试网已上线，你可以在上面构建 dApp。
-
-### 如何获取 ZETA？
-
-你可以在 Discord 服务器的 faucet 频道申请测试网 ZETA，或使用命令行水龙头。详情参见 [水龙头文档](/reference/faucet)。测试网 ZETA 没有、也不会具有任何货币价值，仅供体验与测试 ZetaChain 功能之用。
+以太坊上的 ZETA（ERC-20）保持不变。快照时仍以 ZRC-20 代币形式持有在 ZetaChain 上的资产，可通过 ZetaHub 在其原链上领取。快照时位于池和合约中的 ZETA 无法通过私钥领取。
 
 ### 测试网 ZETA 有价值吗？
 
-没有。测试网 ZETA 没有任何价值，未来也不会产生金钱价值。在测试网执行交易或获得 ZETA 仅用于测试。***
+没有。测试网 ZETA 没有任何货币价值，将来也不会有。

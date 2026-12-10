@@ -1,115 +1,52 @@
 # ZetaChain Documentation
 
-> ZetaChain is a blockchain that connects all blockchains. Build universal apps that work across Ethereum, Bitcoin, Solana, Sui, TON, and more from a single contract. ZetaChain is the only decentralized blockchain and smart contract platform built for omnichain interoperability.
+> ZetaChain builds ZetaLabs, financial intelligence and private AI for crypto, stocks and prediction markets, with leading models and live data. ZETA is the native token behind it. ZETA moved to Solana on Dec 9, 2026 as a native token, 1:1 under the same ticker. The ZetaChain Layer 1 halted at block height 20,755,000 and will not be restarted. These docs describe that network as it ran, plus how to move ZETA to Solana.
 
-## Getting Started
+Key links:
+- ZetaLabs: https://www.zetachain.com/zetalabs
+- ZETA on Solana (migration, supply, utility): https://www.zetachain.com/zeta
+- About ZetaChain: https://www.zetachain.com/company
+- ZetaHub migration portal: https://hub.zetachain.com/migrate
 
-- [What is ZetaChain?](https://www.zetachain.com/docs/start/zetachain/): The Universal Layer for AI and Web3 — build apps that run across chains and models, keep memory private, and monetize without infrastructure.
-- [Why Build on ZetaChain?](https://www.zetachain.com/docs/start/build/): Chain orchestration, cross-chain native token transfers, gasless execution environment.
-- [Universal Apps](https://www.zetachain.com/docs/start/app/): Apps that seamlessly interact with multiple blockchains, including Ethereum, Bitcoin, Solana, and more.
+## Start here
 
-## Architecture
+- [What is ZetaChain?](https://www.zetachain.com/docs/start/zetachain): What ZetaChain is today, the ZETA move to Solana, and the former ZetaChain Layer 1.
+- [FAQ](https://www.zetachain.com/docs/about/info/faq): ZetaChain, ZetaLabs, ZETA, and how to move ZETA to Solana.
+- [About ZetaChain](https://www.zetachain.com/docs/about/overview): Overview of ZetaChain and the docs.
 
-In-depth look at the technical architecture of the ZetaChain protocol.
+## ZETA token
 
-- [ZetaChain EVM](https://www.zetachain.com/docs/developers/evm/): ZetaChain's EVM-compatible execution environment built on Cosmos SDK and CometBFT.
-- [ZETA Token](https://www.zetachain.com/docs/developers/zeta/): ZETA is the native staking, gas and governance token of ZetaChain.
-- [ERC-20 Tokens](https://www.zetachain.com/docs/developers/erc20/): ZetaChain's EVM supports standard ERC-20 tokens.
-- [Account Addresses](https://www.zetachain.com/docs/developers/addresses/): Learn about types of account addresses, how to use and convert between them.
-- [Staking Rewards](https://www.zetachain.com/docs/developers/rewards/): How staking rewards are calculated.
+- [ZETA Token](https://www.zetachain.com/docs/about/token-utility/token): The 2.1 billion maximum supply, how ZETA was used on the ZetaChain Layer 1, and its move to Solana.
+- [ZETA Distribution](https://www.zetachain.com/docs/about/token-utility/distribution): Allocations, vesting and the burn of undistributed validator emissions through 2027.
+- [Token Utility](https://www.zetachain.com/docs/about/token-utility/overview): How ZETA worked on the ZetaChain Layer 1: gas, staking and governance.
+- [Get ZETA](https://www.zetachain.com/docs/users/zetahub/get-zeta): Claiming ZETA on Solana through the ZetaHub migration portal.
 
-## Tools & Reference — Network
+## Former ZetaChain Layer 1 (halted at block 20,755,000)
 
-- [Network Details](https://www.zetachain.com/docs/reference/details/): ZetaChain testnet and mainnet details including chain IDs, network names, and currency info.
-- [RPC/API Endpoints](https://www.zetachain.com/docs/reference/api/): API endpoints that can be used to interact with ZetaChain, including EVM RPC, Cosmos REST, and Tendermint RPC.
-- [ZetaChain HTTP API](https://www.zetachain.com/docs/reference/openapi/): Swagger documentation for the API of ZetaChain.
+- [ZetaChain EVM](https://www.zetachain.com/docs/developers/evm): The Layer 1's EVM execution environment, built on Cosmos SDK and CometBFT.
+- [Account Addresses](https://www.zetachain.com/docs/developers/addresses): bech32 (zeta1...) and EVM (0x...) address formats.
+- [Address Converter](https://www.zetachain.com/docs/reference/tools/address-converter): Convert addresses between bech32 and EVM formats.
+- [Explorers](https://www.zetachain.com/docs/reference/explorers): Block explorers for looking up past transactions and accounts.
+- [Network Details](https://www.zetachain.com/docs/reference/details): Chain IDs and network parameters.
+- [RPC/API endpoints](https://www.zetachain.com/docs/reference/api): RPC and API endpoints for the network.
+- [Staking Rewards](https://www.zetachain.com/docs/developers/rewards): How staking rewards were calculated until the snapshot.
+- [Run a Node](https://www.zetachain.com/docs/nodes/overview): Node and validator guides for the Layer 1.
 
-## Tools & Reference — Developer Tools
+## Using ZetaHub and wallets
 
-- [CLI](https://www.zetachain.com/docs/reference/cli/): Command line interface for building and interacting with universal apps.
-- [Localnet](https://www.zetachain.com/docs/reference/localnet/): Build and interact with your universal app in a local dev environment.
-- [Toolkit](https://www.zetachain.com/docs/reference/toolkit/): TypeScript SDK for building universal apps.
-- [Contract Registry](https://www.zetachain.com/docs/reference/registry/): Registry of protocol contracts deployed on ZetaChain and connected chains.
-- [Faucet](https://www.zetachain.com/docs/reference/faucet/): A guide to get testnet ZETA through the faucet.
-- [Block Explorers](https://www.zetachain.com/docs/reference/explorers/): Block explorers for ZetaChain mainnet and testnet.
-- [MCP Server](https://www.zetachain.com/docs/reference/mcp/): Add ZetaChain MCP server to Cursor or Claude Code for AI-assisted development.
-- [Address Converter](https://www.zetachain.com/docs/reference/tools/address-converter/): Convert between EVM and Cosmos (bech32) address formats.
-- [Governance Proposals](https://www.zetachain.com/docs/reference/tools/proposals/): View and track ZetaChain governance proposals.
+- [Add ZetaChain to your Wallet](https://www.zetachain.com/docs/users/zetahub/create-wallet): Network settings for MetaMask and other EVM wallets.
+- [Connect a Wallet in ZetaHub](https://www.zetachain.com/docs/users/zetahub/connect-wallet): Connecting a wallet to ZetaHub.
+- [Wallets](https://www.zetachain.com/docs/about/services/wallets): EVM and Cosmos wallets that work with ZetaChain addresses.
 
-## Run a Node
+## Key facts
 
-Become an important part of the ZetaChain network by running a node.
-
-### Getting Started
-
-- [Technical Requirements](https://www.zetachain.com/docs/nodes/start-here/requirements/): Hardware and software requirements before you start running a ZetaChain node.
-- [Setting Up a Node](https://www.zetachain.com/docs/nodes/start-here/setup/): A guide to set up a ZetaChain mainnet or testnet node.
-- [Syncing a Node](https://www.zetachain.com/docs/nodes/start-here/syncing/): Syncing a node using snapshots or KSYNC.
-- [Create a Core Validator](https://www.zetachain.com/docs/nodes/start-here/validator/): Become a core validator on the ZetaChain network.
-
-### Validation
-
-- [Create a Core Validator](https://www.zetachain.com/docs/nodes/validate/validator/): Detailed guide for becoming a core validator on ZetaChain.
-- [Validator on Google Compute Engine](https://www.zetachain.com/docs/nodes/validate/validator-gcp/): Host a core validator on Google Compute Engine.
-
-## Using ZetaChain Products
-
-### ZetaHub
-
-- [Add ZetaChain to your Wallet](https://www.zetachain.com/docs/users/zetahub/create-wallet/): How to add the ZetaChain network to your wallet.
-- [Connect a Wallet in ZetaHub](https://www.zetachain.com/docs/users/zetahub/connect-wallet/): How to connect your wallet and use it in ZetaHub.
-- [Get ZETA](https://www.zetachain.com/docs/users/zetahub/get-zeta/): How to get ZETA tokens.
-- [Pool ZETA](https://www.zetachain.com/docs/users/zetahub/pool/): Add tokens to liquidity pools on ZetaChain, earn fees, view pool details, and manage your positions.
-- [Delegate/Stake ZETA](https://www.zetachain.com/docs/users/zetahub/stake/): Explore ZetaChain validators and delegate ZETA.
-- [Enroll in Zeta XP](https://www.zetachain.com/docs/users/zetahub/enroll-zeta-xp/): Enroll in the XP program to earn experience points by engaging with the ZetaChain ecosystem.
-- [Earn Zeta XP](https://www.zetachain.com/docs/users/zetahub/earn-zeta-xp/): Participate in activities to earn XP, including staking, trading, and engaging with apps.
-- [Send Assets](https://www.zetachain.com/docs/users/zetahub/send/): Move your assets in and out of the ZetaChain network.
-
-### Wallets
-
-- [Keplr Wallet](https://www.zetachain.com/docs/users/keplr/): Setting up and using Keplr Wallet with ZetaChain.
-- [Leap Wallet](https://www.zetachain.com/docs/users/leap/): Setting up and using Leap Wallet with ZetaChain.
-- [Ping Pub Explorer](https://www.zetachain.com/docs/users/pingpub/): Using a block explorer for Cosmos-based blockchains.
-
-### Node CLI
-
-- [Installing the CLI](https://www.zetachain.com/docs/users/cli/setup/): zetacored CLI is a command line tool that allows you to interact with the ZetaChain network.
-- [Adding an Account](https://www.zetachain.com/docs/users/cli/account/): Create or recover a ZetaChain account using the CLI.
-- [Querying Balances](https://www.zetachain.com/docs/users/cli/balances/): Check token balances for a ZetaChain account.
-- [Delegating to a Validator](https://www.zetachain.com/docs/users/cli/delegate/): Stake ZETA tokens by delegating to a validator.
-- [Withdrawing Rewards](https://www.zetachain.com/docs/users/cli/rewards/): Claim staking rewards from your delegations.
-- [Governance](https://www.zetachain.com/docs/users/cli/governance/): Participate in ZetaChain governance proposals.
-
-## About ZetaChain
-
-- [About ZetaChain](https://www.zetachain.com/docs/about/overview/): The foundational, public blockchain that enables omnichain, generic smart contracts and messaging between any blockchain.
-
-### ZETA Token
-
-- [Token Utility](https://www.zetachain.com/docs/about/token-utility/overview/): How ZETA is used across components of the ZetaChain ecosystem.
-- [ZETA Token](https://www.zetachain.com/docs/about/token-utility/token/): All about the total supply of the ZETA token.
-- [ZETA Distribution](https://www.zetachain.com/docs/about/token-utility/distribution/): How the total supply of ZETA is distributed.
-- [Validator Incentives](https://www.zetachain.com/docs/about/token-utility/validators/): How validator incentives are structured for securing the network.
-- [Gas Fees](https://www.zetachain.com/docs/about/token-utility/gas/): How ZETA is used for gas fees for the network.
-- [Core Liquidity Pools](https://www.zetachain.com/docs/about/token-utility/liquidity/): All about the core liquidity pools on ZetaChain.
-
-### Apps & Services
-
-- [Services & Providers](https://www.zetachain.com/docs/about/services/): Oracles, subgraphs, data providers, account abstraction and more.
-- [Wallets](https://www.zetachain.com/docs/about/services/wallets/): Supported EVM, Bitcoin and Cosmos wallets.
-- [The Graph](https://www.zetachain.com/docs/about/services/the-graph/): Subgraphs and decentralized indexing protocol.
-- [Alchemy](https://www.zetachain.com/docs/about/services/alchemy/): Node API and subgraphs.
-- [Pyth](https://www.zetachain.com/docs/about/services/pyth/): Price and VRF oracle.
-- [Particle Network](https://www.zetachain.com/docs/about/services/particle/): Account abstraction.
-- [Envio](https://www.zetachain.com/docs/about/services/envio/): Real-time data indexer.
-- [SubQuery](https://www.zetachain.com/docs/about/services/subquery/): Open-source, flexible, multi-chain data indexer.
-- [GoldRush](https://www.zetachain.com/docs/about/services/goldrush/): Historical blockchain data API.
-- [Web3 Name SDK](https://www.zetachain.com/docs/about/services/space-id/): SPACE ID Web3 Name SDK.
-- [OnFinality](https://www.zetachain.com/docs/about/services/onfinality/): Subgraph and SubQuery indexer.
-- [Anuma](https://www.zetachain.com/docs/about/services/anuma/): Privacy-focused multi-model AI chat platform.
-
-### More Info
-
-- [Bug Bounty Program](https://www.zetachain.com/docs/about/info/bounty/): Contribute to ZetaChain by finding and reporting bugs.
-- [Glossary](https://www.zetachain.com/docs/about/info/glossary/): Common terms used with ZetaChain.
-- [FAQs](https://www.zetachain.com/docs/about/info/faq/): Frequently asked questions about building on ZetaChain.
+- ZetaChain builds ZetaLabs, financial intelligence and private AI for crypto, stocks and prediction markets, with leading models and live data. ZETA is the native token behind it.
+- ZETA moved to Solana on Dec 9, 2026 as a native token, 1:1 under the same ticker.
+- A snapshot recorded every balance at block height 20,755,000: liquid, delegated, unbonding and unclaimed rewards. The ZetaChain Layer 1 halted at that height and will not be restarted.
+- Holders claim ZETA on Solana at the ZetaHub migration portal (https://hub.zetachain.com/migrate). There is no fee, no SOL is needed, and the minimum is 10 ZETA. The portal asks for a signature, never a transaction, and never a seed phrase.
+- Staked ZETA was credited automatically at the snapshot. No one needed to unstake. Staking rewards stopped at the snapshot height.
+- Exchange balances convert without holder action. Each exchange sets its own window.
+- ZETA on Ethereum (ERC-20) is not changed.
+- ZRC-20 tokens held on ZetaChain at the snapshot can be claimed back on their original chain through ZetaHub. ZETA that was in pools and contracts at the snapshot can't be claimed by a key.
+- The migration created no ZETA. The maximum supply stays 2,100,000,000 ZETA, less about 55 million ZETA of undistributed validator emissions burned monthly through 2027.
+- ZetaScan remains available, and an archive node with read-only RPC is provided through Oct 31, 2027.
