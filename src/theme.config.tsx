@@ -131,15 +131,25 @@ const nextraDocsThemeConfig: DocsThemeConfig = {
       .replace(/\/+$/, "")
       .replace(/\.(?:en-US|zh-CN)$/, "")
       .replace(/^\/index$/, "");
-    const localePrefix = locale && locale !== defaultLocale ? `/${locale}` : "";
-    const url = `${defaultBaseUrl.replace(/\/+$/, "")}${localePrefix}${path}`;
+    const base = defaultBaseUrl.replace(/\/+$/, "");
+    const urlFor = (l?: string) => `${base}${l && l !== defaultLocale ? `/${l}` : ""}${path}`;
+    const url = urlFor(locale);
     const description = frontMatter.description || nextSeoProps.description;
+
+    // Every page exists in both locales (see CLAUDE.md), so each one points search
+    // engines at its other-language version. English is the default for everyone else.
+    const languageAlternates = [
+      { hrefLang: "en-US", href: urlFor("en-US") },
+      { hrefLang: "zh-CN", href: urlFor("zh-CN") },
+      { hrefLang: "x-default", href: urlFor("en-US") },
+    ];
 
     return {
       ...nextSeoProps,
       canonical: url,
       description,
-      openGraph: { ...nextSeoProps.openGraph, url, description },
+      languageAlternates,
+      openGraph: { ...nextSeoProps.openGraph, url, description, locale: locale === "zh-CN" ? "zh_CN" : "en_US" },
     };
   },
 

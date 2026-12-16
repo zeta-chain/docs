@@ -1,7 +1,8 @@
 import { NextSeoProps } from "next-seo";
 
 export const defaultTitle = "ZetaChain Docs";
-export const defaultDescription = "ZetaChain Docs are designed to help you build with ZetaChain.";
+export const defaultDescription =
+  "ZetaChain builds ZetaLabs, financial intelligence and private AI for crypto, stocks and prediction markets, with leading models and live data. ZETA is the native token behind it.";
 export const defaultBaseUrl = "https://www.zetachain.com/docs/";
 
 export const nextSeoProps: NextSeoProps = {
