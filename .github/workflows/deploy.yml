@@ -9,17 +9,19 @@ on:
 concurrency:
   group: deploy-production
   cancel-in-progress: false
+permissions:
+  contents: read
 jobs:
   Deploy-Production:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26
       - name: Set up Node.js 20
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@3235b876344d2a9aa001b8d1453c930bba69e610
         with:
           node-version: 20
       - name: Install Vercel CLI
-        run: npm install --global vercel@latest
+        run: npm install --global vercel@65.14.0
       - name: Pull Vercel Environment Information
         run: vercel pull --yes --environment=production --token=${{
           secrets.VERCEL_TOKEN }}
