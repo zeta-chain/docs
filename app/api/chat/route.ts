@@ -8,7 +8,7 @@ import { z } from "zod";
 const CHATBASE_URL = "https://www.chatbase.co/api/v1/chat";
 const DOCS_CHATBOT_ID = "HwoQ2Sf9rFFtdW59sbYKF";
 const MIN_CONTENT_LENGTH = 1;
-const MAX_REQUEST_LENGTH = 256 * 1024;
+const MAX_REQUEST_SIZE = 256 * 1024;
 const MAX_RESPONSE_SIZE = 1 * 1024 * 1024; // 1MB
 const HEARTBEAT_MS = 15000;
 
@@ -86,11 +86,11 @@ export const POST = async (req: NextRequest) => {
   // Parse & validate body
   let body: unknown;
   try {
-    const raw = await req.text();
-    if (raw.length > MAX_REQUEST_LENGTH) {
+    const raw = await req.arrayBuffer();
+    if (raw.byteLength > MAX_REQUEST_SIZE) {
       return json(413, { error: "Conversation is too long, please start a new one" }, headers);
     }
-    body = JSON.parse(raw);
+    body = JSON.parse(new TextDecoder().decode(raw));
   } catch {
     return json(400, { error: "Invalid JSON body" }, headers);
   }
