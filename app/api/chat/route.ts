@@ -6,9 +6,9 @@ import { NextRequest } from "next/server";
 import { z } from "zod";
 
 const CHATBASE_URL = "https://www.chatbase.co/api/v1/chat";
+const DOCS_CHATBOT_ID = "HwoQ2Sf9rFFtdW59sbYKF";
 const MIN_CONTENT_LENGTH = 1;
-const MIN_TEMPERATURE = 0;
-const MAX_TEMPERATURE = 1;
+const MAX_REQUEST_SIZE = 256 * 1024;
 const MAX_RESPONSE_SIZE = 1 * 1024 * 1024; // 1MB
 const HEARTBEAT_MS = 15000;
 
@@ -21,10 +21,8 @@ const ChatRequestSchema = z.object({
       })
     )
     .min(MIN_CONTENT_LENGTH, "At least one message is required"),
-  chatbotId: z.string().min(MIN_CONTENT_LENGTH, "chatbotId is required"),
+  chatbotId: z.literal(DOCS_CHATBOT_ID),
   stream: z.boolean().default(false),
-  temperature: z.number().min(MIN_TEMPERATURE).max(MAX_TEMPERATURE).optional(),
-  model: z.string().trim().min(MIN_CONTENT_LENGTH).optional(),
   conversationId: z.string().trim().min(MIN_CONTENT_LENGTH).optional(),
 });
 
@@ -88,7 +86,11 @@ export const POST = async (req: NextRequest) => {
   // Parse & validate body
   let body: unknown;
   try {
-    body = await req.json();
+    const raw = await req.arrayBuffer();
+    if (raw.byteLength > MAX_REQUEST_SIZE) {
+      return json(413, { error: "Conversation is too long, please start a new one" }, headers);
+    }
+    body = JSON.parse(new TextDecoder().decode(raw));
   } catch {
     return json(400, { error: "Invalid JSON body" }, headers);
   }
@@ -99,7 +101,7 @@ export const POST = async (req: NextRequest) => {
     return json(400, { error: `${first.path.join(".")}: ${first.message}` }, headers);
   }
 
-  const { messages, chatbotId, stream, temperature, model, conversationId } = parsed.data;
+  const { messages, chatbotId, stream, conversationId } = parsed.data;
 
   const trimmedConversationId = conversationId?.trim();
   const hasConversationId = !!trimmedConversationId;
@@ -110,8 +112,6 @@ export const POST = async (req: NextRequest) => {
     stream,
   };
   if (hasConversationId) payload.conversationId = trimmedConversationId;
-  if (temperature !== undefined) payload.temperature = temperature;
-  if (model !== undefined) payload.model = model;
 
   // Call Chatbase
   const upstream = await fetch(CHATBASE_URL, {
